@@ -1,0 +1,172 @@
+/* 
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  font-size: 18px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+}
+
+.todo-item_completed .todo-item__text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-item__text {
+  cursor: pointer;
+}
+
+.todo-item__button-container {
+  display: flex;
+}
+
+.todo-item__edit-btn {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.todo-item__edit-btn:hover {
+  background-color: #45a049;
+}
+
+.todo-item__delete-btn {
+  background-color: #f44336;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.todo-item__delete-btn:hover {
+  background-color: #da190b;
+}
+
+.todo-item__Save {
+  width: 250px;
+  height: 30px;
+  border-radius: 3px;
+  border: 1px solid #dee0e3;
+  padding: 7px;
+  margin-right: 5px;
+  background-color: #f8f8f8;
+  box-shadow: inset 0 1px 2px #dee0e3;
+}
+
+.todo-item__edit-input {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.todo-item__edit-input:hover {
+  background-color: #45a049;
+} */
+/* todoitem.css */
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.todo-item_completed .todo-item__text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-item__text {
+  cursor: pointer;
+}
+
+.todo-item__button-container {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-item__edit-btn,
+.todo-item__delete-btn {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.todo-item__delete-btn {
+  background-color: #f44336;
+}
+
+.todo-item__edit-btn:hover {
+  background-color: #45a049;
+}
+
+.todo-item__delete-btn:hover {
+  background-color: #da190b;
+}
+
+.todo-item__Save {
+  width: 250px;
+  height: 30px;
+  border-radius: 3px;
+  border: 1px solid #dee0e3;
+  padding: 7px;
+  margin-right: 5px;
+  background-color: #f8f8f8;
+  box-shadow: inset 0 1px 2px #dee0e3;
+}
+
+.todo-item__edit-input {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.todo-item__edit-input:hover {
+  background-color: #45a049;
+}

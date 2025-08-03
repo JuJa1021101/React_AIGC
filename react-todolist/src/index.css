@@ -1,0 +1,12 @@
+/* 在全部的css样式定义，通用业务，通用样式 */
+
+body, div, dl, dt, dd, ul, li, h1, h2, h3, h4, h5, h6, pre, code, form, fieldset, legend, input, button, textarea, blockquote{
+  margin: 0;
+  padding: 0;
+  
+}
+body{
+  background-image: url('https://bpic.588ku.com/back_origin_min_pic/21/03/15/2fbd7054472e43ea9bf7e2a40bce98bb.jpg');
+  background-size: cover;
+  background-repeat:no-repeat ;
+}

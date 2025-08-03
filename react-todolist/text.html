@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .show{
+            width: 100px;
+            height: 200px;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div id="container"></div>
+    <script>
+        let container = document.getElementById('container');
+        //重绘 回流 开销大 开发中避免
+        // container.style.width = '100px'
+        // container.style.height = '200px'//涉及到重绘  
+        // container.style.backgroundColor = 'green'
+        container.classList.add('show')
+        // // let content = ''
+        // let content = document.createDocumentFragment();//文档碎片 可以像真实DOM一样去挂载节点
+
+        // for (var index = 0; index < 10000; index++) {
+        //     //执行会很快
+        //     let oSpan = document.createElement('span');
+        //     oSpan.innerHTML = '测试';
+        //     content.appendChild(oSpan); 
+        //     // content += '<span>测试</span>';
+            
+        // }//执行会快 只一次dom操作
+        // container.appendChild(content)//慢 一次可把文档碎片节点挂上去了 交接 自动消失
+        // //修改
+
+
+    </script>
+</body>
+</html>
